@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>Взломы через рекламу Telegram: HTML в баннерах и риски 2026</title>
+  <meta name="description" content="Почему реклама и виджеты в Telegram могут становиться вектором атаки. HTML-вставки, отсутствие жёсткой проверки контента баннеров, массовые инциденты и как защитить аккаунт.">
+  <meta name="keywords" content="telegram ads взлом, html баннер telegram, уязвимость рекламы telegram, защита аккаунта telegram, telegram widgets malware">
+  <meta name="description-ru" content="Почему реклама и виджеты в Telegram могут становиться вектором атаки. HTML-вставки, отсутствие жёсткой проверки контента баннеров, массовые инциденты и как защитить аккаунт.">
+  <meta name="description-en" content="Why Telegram ads and widgets can become an attack vector. HTML inserts, limited banner content checks, related incidents and how to protect your account.">
+  <meta name="description-zh" content="为什么 Telegram 广告和小组件可能成为攻击载体。HTML 插入、横幅内容检查有限、相关事件以及如何保护账户。">
+  <meta property="og:title" content="Взломы через рекламу Telegram: HTML в баннерах">
+  <meta property="og:description" content="Разбор рисков рекламных форматов Telegram и практических мер защиты.">
+  <meta property="og:image" content="https://files-srv1-cloud.dalam.world/wp-cont/cloud1/Dalam.World_986a24368fb19c3f_Dalam.World_66318d5f24.jpg">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="telegram-ads.html">
+  <link rel="alternate" hreflang="ru" href="telegram-ads.html?lang=ru">
+  <link rel="alternate" hreflang="en" href="telegram-ads.html?lang=en">
+  <link rel="alternate" hreflang="zh" href="telegram-ads.html?lang=zh">
+    <script src="https://res.dalam.world/dwmw.js?th" async></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Взломы через рекламу Telegram: HTML в баннерах и риски",
+    "description": "Разбор рисков рекламных форматов и виджетов Telegram для пользователей",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-02",
+    "author": { "@type": "Organization", "name": "Security Awareness Hub" },
+    "publisher": { "@type": "Organization", "name": "Security Awareness Hub" },
+    "inLanguage": ["ru", "en", "zh"],
+    "mainEntityOfPage": "telegram-ads.html"
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-overlay"></div>
+  <div class="bg-grid"></div>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>Security Hub</span>
+      </a>
+      <nav>
+        <a href="index.html">
+          <span class="inline-lang active" data-lang="ru">Главная</span>
+          <span class="inline-lang" data-lang="en">Home</span>
+          <span class="inline-lang" data-lang="zh">首页</span>
+        </a>
+        <a href="telegram-ads.html" class="active">Telegram Ads</a>
+        <a href="apple-ios.html">
+          <span class="inline-lang active" data-lang="ru">iOS</span>
+          <span class="inline-lang" data-lang="en">iOS</span>
+          <span class="inline-lang" data-lang="zh">iOS</span>
+        </a>
+        <a href="protection.html">
+          <span class="inline-lang active" data-lang="ru">Защита</span>
+          <span class="inline-lang" data-lang="en">Protection</span>
+          <span class="inline-lang" data-lang="zh">防护</span>
+        </a>
+      </nav>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <article>
+    <header class="article-header">
+      <div class="breadcrumb">
+        <a href="index.html">
+          <span class="inline-lang active" data-lang="ru">Главная</span>
+          <span class="inline-lang" data-lang="en">Home</span>
+          <span class="inline-lang" data-lang="zh">首页</span>
+        </a> / Telegram Ads
+      </div>
+      <h1 data-lang="ru">Реклама в Telegram и риски HTML-вставок: почему это важно для пользователей</h1>
+      <h1 data-lang="en">Telegram Ads and HTML Insert Risks: Why It Matters for Users</h1>
+      <h1 data-lang="zh">Telegram 广告与 HTML 插入风险：为什么对用户很重要</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-02</span>
+        <span>⏱ 8–10 мин</span>
+        <span>🏷 Security / Telegram</span>
+      </div>
+    </header>
+
+    <div class="article-body">
+      <!-- RU -->
+      <div data-lang="ru">
+        <div class="alert-box">
+          <h4>Важно</h4>
+          <p>Материал описывает известные классы рисков и публичные инциденты. Цель — помочь пользователям снизить вероятность компрометации аккаунта, а не дать инструкции злоумышленникам.</p>
+        </div>
+
+        <p>Telegram активно монетизирует платформу через рекламу: спонсорские сообщения, баннеры в каналах, интерактивные форматы и виджеты. Для пользователя это выглядит как обычная реклама. Для атакующих — потенциальный канал доставки вредоносного контента, особенно если платформа недостаточно жёстко проверяет HTML/JS-содержимое рекламных креативов и связанных форматов.</p>
+
+        <h2>В чём суть проблемы</h2>
+        <p>В отличие от классических рекламных сетей с многоуровневой модерацией, часть рекламных и интерактивных форматов в мессенджерах исторически имела более «мягкие» проверки. Когда в баннер или виджет можно встроить HTML (или связанный с ним скриптовый код), появляется риск:</p>
+        <ul>
+          <li>перенаправления на фишинговые страницы;</li>
+          <li>запуска скриптов в контексте клиента или браузера при определённых условиях;</li>
+          <li>социальной инженерии через «официальный» вид рекламы;</li>
+          <li>массового охвата — реклама показывается тысячам пользователей.</li>
+        </ul>
+        <p>Именно поэтому инциденты, связанные с рекламными форматами и виджетами Telegram, вызывают повышенное внимание: один скомпрометированный креатив теоретически может затронуть большую аудиторию.</p>
+
+        <h2>Что известно из публичных инцидентов</h2>
+        <p>В 2025–2026 годах исследователи и компании по безопасности неоднократно фиксировали:</p>
+        <ul>
+          <li>случаи доставки вредоносных файлов и HTML-контента через чаты и каналы под видом медиа;</li>
+          <li>проблемы с обработкой HTML при экспорте чатов (XSS в экспортированных файлах);</li>
+          <li>подозрения и отключения интерактивных HTML-виджетов после обнаружения попыток доставки троянов (в т.ч. WebRAT-подобных);</li>
+          <li>фишинговые и malware-кампании, использующие рекламу и «спонсорские» размещения в экосистеме Telegram.</li>
+        </ul>
+        <p>Прямая связь «Telegram Ads не проверяет HTML → массовые взломы аккаунтов только через Ads» в открытых источниках формулируется осторожно. Однако совокупность факторов (рекламный охват + богатые форматы + человеческий фактор) делает рекламные поверхности привлекательными для злоумышленников.</p>
+
+        <h2>Почему это бьёт именно по аккаунтам Telegram</h2>
+        <p>Компрометация устройства или сессии часто заканчивается захватом аккаунта мессенджера:</p>
+        <ul>
+          <li>кража сессионных данных / токенов;</li>
+          <li>фишинг кода подтверждения;</li>
+          <li>малварь, которая читает локальные данные клиента;</li>
+          <li>социальная инженерия через уже взломанные контакты.</li>
+        </ul>
+        <p>После захвата аккаунта злоумышленники рассылают спам, фишинг друзьям, продают доступ или используют канал для дальнейшего распространения.</p>
+
+        <h2>Что делать пользователю (кратко)</h2>
+        <div class="protect-list">
+          <div class="protect-item">
+            <div class="num">1</div>
+            <div>
+              <strong>Не кликайте по рекламе «на автомате»</strong><br>
+              Особенно по креативам с обещаниями «бесплатно», «срочно», «подарок», «проверьте активность».
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">2</div>
+            <div>
+              <strong>Проверяйте активные сессии</strong><br>
+              Настройки → Устройства / Сессии. Завершайте незнакомые.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">3</div>
+            <div>
+              <strong>Включите двухфакторную аутентификацию</strong><br>
+              Облачный пароль + подтверждение — базовая гигиена.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">4</div>
+            <div>
+              <strong>Обновляйте клиент Telegram</strong><br>
+              Официальные клиенты получают исправления известных проблем.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">5</div>
+            <div>
+              <strong>На старых устройствах будьте осторожнее</strong><br>
+              Не открывайте сомнительные каналы и рекламу с основного (единственного) устройства.
+            </div>
+          </div>
+        </div>
+
+        <div class="alert-box success">
+          <h4>Рекомендация</h4>
+          <p>Подробный чек-лист защиты — на странице <a href="protection.html">«Максимальная защита»</a>. Там же — советы по iOS и общему поведению.</p>
+        </div>
+
+        <h2>Вывод</h2>
+        <p>Рекламные и интерактивные форматы Telegram — удобный и массовый канал. Пока платформа усиливает проверки, пользователю остаётся снижать поверхность атаки: не доверять рекламе слепо, держать 2FA, следить за сессиями и обновлениями. Большинство успешных атак опираются не на «нулевой день», а на привычку кликать и игнорировать предупреждения.</p>
+      </div>
+
+      <!-- EN -->
+      <div data-lang="en">
+        <div class="alert-box">
+          <h4>Important</h4>
+          <p>This material describes known risk classes and public incidents. The goal is to help users reduce the chance of account compromise — not to provide instructions for attackers.</p>
+        </div>
+
+        <p>Telegram monetizes the platform through ads: sponsored messages, channel banners, interactive formats and widgets. To users this looks like normal advertising. To attackers it is a potential delivery channel for malicious content, especially when HTML/JS content in creatives is not strictly controlled.</p>
+
+        <h2>The core issue</h2>
+        <p>Unlike classic ad networks with multi-layer moderation, some messenger ad and interactive formats have historically had softer checks. When a banner or widget can embed HTML (or related script), risks appear:</p>
+        <ul>
+          <li>redirects to phishing pages;</li>
+          <li>script execution in client or browser context under certain conditions;</li>
+          <li>social engineering via “official-looking” ads;</li>
+          <li>mass reach — one creative can be shown to thousands of users.</li>
+        </ul>
+
+        <h2>What public incidents show</h2>
+        <p>In 2025–2026 researchers and security firms repeatedly reported:</p>
+        <ul>
+          <li>malware and HTML content delivered via chats/channels disguised as media;</li>
+          <li>HTML export XSS issues in Telegram Desktop;</li>
+          <li>suspicions and temporary disabling of interactive HTML widgets after trojan delivery attempts (including WebRAT-like);</li>
+          <li>phishing and malware campaigns using ads and sponsored placements in the Telegram ecosystem.</li>
+        </ul>
+        <p>A direct claim “Telegram Ads does not check HTML → mass account hacks only via Ads” is stated cautiously in open sources. Still, the combination of ad reach + rich formats + human factors makes ad surfaces attractive to attackers.</p>
+
+        <h2>Why this hits Telegram accounts</h2>
+        <p>Device or session compromise often ends with messenger account takeover: session theft, confirmation-code phishing, malware reading local client data, or social engineering via already-compromised contacts. After takeover, attackers spam friends, sell access, or use the account for further distribution.</p>
+
+        <h2>What users should do (short)</h2>
+        <div class="protect-list">
+          <div class="protect-item"><div class="num">1</div><div><strong>Do not click ads on autopilot</strong><br>Especially creatives promising “free”, “urgent”, “gift”, “check your activity”.</div></div>
+          <div class="protect-item"><div class="num">2</div><div><strong>Check active sessions</strong><br>Settings → Devices / Sessions. Terminate unknown ones.</div></div>
+          <div class="protect-item"><div class="num">3</div><div><strong>Enable two-factor authentication</strong><br>Cloud password + confirmation is basic hygiene.</div></div>
+          <div class="protect-item"><div class="num">4</div><div><strong>Update the Telegram client</strong><br>Official clients receive fixes for known issues.</div></div>
+          <div class="protect-item"><div class="num">5</div><div><strong>Be extra careful on older devices</strong><br>Do not open dubious channels or ads from your main (only) device.</div></div>
+        </div>
+
+        <div class="alert-box success">
+          <h4>Recommendation</h4>
+          <p>Full protection checklist is on the <a href="protection.html">Maximum Protection</a> page. It also covers iOS and general behaviour.</p>
+        </div>
+
+        <h2>Conclusion</h2>
+        <p>Telegram’s ad and interactive formats are convenient and high-reach. While the platform tightens checks, users should reduce attack surface: do not trust ads blindly, keep 2FA, monitor sessions and updates. Most successful attacks rely not on zero-days but on the habit of clicking and ignoring warnings.</p>
+      </div>
+
+      <!-- ZH -->
+      <div data-lang="zh">
+        <div class="alert-box">
+          <h4>重要</h4>
+          <p>本文描述已知风险类型和公开事件。目标是帮助用户降低账户被入侵的可能性，而非向攻击者提供指导。</p>
+        </div>
+
+        <p>Telegram 通过广告实现平台变现：赞助消息、频道横幅、互动格式和小组件。对用户而言这是普通广告；对攻击者而言，尤其是在广告创意中的 HTML/JS 内容未严格控制时，它可能成为恶意内容的投递渠道。</p>
+
+        <h2>问题核心</h2>
+        <p>与具有多层审核的传统广告网络不同，部分即时通讯应用的广告和互动格式历史上审核较松。当横幅或小组件可嵌入 HTML（或相关脚本）时，会出现以下风险：</p>
+        <ul>
+          <li>重定向至钓鱼页面；</li>
+          <li>在特定条件下在客户端或浏览器上下文中执行脚本；</li>
+          <li>通过“官方外观”的广告进行社会工程；</li>
+          <li>大规模触达——一个创意可展示给数千用户。</li>
+        </ul>
+
+        <h2>公开事件显示了什么</h2>
+        <p>2025–2026 年，研究人员和安全公司多次报告：</p>
+        <ul>
+          <li>通过聊天/频道以媒体伪装投递恶意软件和 HTML 内容；</li>
+          <li>Telegram Desktop 中 HTML 导出的 XSS 问题；</li>
+          <li>在发现木马投递尝试（包括类似 WebRAT）后对互动 HTML 小组件的怀疑和临时禁用；</li>
+          <li>利用 Telegram 生态系统中广告和赞助位的钓鱼与恶意软件活动。</li>
+        </ul>
+        <p>公开来源中对“Telegram Ads 不检查 HTML → 仅通过 Ads 发生大规模账户入侵”的表述较为谨慎。但广告触达 + 丰富格式 + 人为因素的组合，仍使广告面成为攻击者的目标。</p>
+
+        <h2>为什么会影响到 Telegram 账户</h2>
+        <p>设备或会话被入侵后，常以即时通讯账户被接管告终：会话窃取、确认码钓鱼、读取本地客户端数据的恶意软件，或通过已失陷联系人进行的社会工程。接管后，攻击者向好友发送垃圾信息、出售访问权，或利用账户进一步传播。</p>
+
+        <h2>用户应做什么（简要）</h2>
+        <div class="protect-list">
+          <div class="protect-item"><div class="num">1</div><div><strong>不要自动点击广告</strong><br>尤其是承诺“免费”“紧急”“礼物”“检查活跃度”的创意。</div></div>
+          <div class="protect-item"><div class="num">2</div><div><strong>检查活动会话</strong><br>设置 → 设备/会话。终止未知会话。</div></div>
+          <div class="protect-item"><div class="num">3</div><div><strong>启用双重认证</strong><br>云密码 + 确认是基本卫生措施。</div></div>
+          <div class="protect-item"><div class="num">4</div><div><strong>更新 Telegram 客户端</strong><br>官方客户端会收到已知问题的修复。</div></div>
+          <div class="protect-item"><div class="num">5</div><div><strong>在旧设备上更加谨慎</strong><br>不要从主（唯一）设备打开可疑频道或广告。</div></div>
+        </div>
+
+        <div class="alert-box success">
+          <h4>建议</h4>
+          <p>完整防护清单见 <a href="protection.html">最大防护</a> 页面，同时涵盖 iOS 与一般行为建议。</p>
+        </div>
+
+        <h2>结论</h2>
+        <p>Telegram 的广告和互动格式方便且覆盖面广。在平台加强检查的同时，用户应减少攻击面：不要盲目信任广告、保持 2FA、监控会话和更新。大多数成功攻击依赖的不是零日漏洞，而是点击习惯和对警告的忽视。</p>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    <p>
+      <span class="inline-lang active" data-lang="ru">© 2026 Security Awareness Hub · <a href="index.html">На главную</a></span>
+      <span class="inline-lang" data-lang="en">© 2026 Security Awareness Hub · <a href="index.html">Home</a></span>
+      <span class="inline-lang" data-lang="zh">© 2026 Security Awareness Hub · <a href="index.html">首页</a></span>
+    </p>
+  </footer>
+  <script src="js/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>Уязвимости Apple iOS 2026: drive-by атаки и как защититься без обязательного обновления</title>
+  <meta name="description" content="Drive-by атаки на старых версиях iOS через вредоносные сайты. Почему обновление критично, но поведение тоже важно. Практические меры защиты iPhone и аккаунтов Telegram/WhatsApp.">
+  <meta name="keywords" content="уязвимости iOS 2026, drive-by iPhone, защита iOS без обновления, Coruna DarkSword, WhatsApp требует обновления iOS, malware через сайт iPhone">
+  <meta name="description-ru" content="Drive-by атаки на старых версиях iOS через вредоносные сайты. Почему обновление критично, но поведение тоже важно. Практические меры защиты iPhone.">
+  <meta name="description-en" content="Drive-by attacks on older iOS versions via malicious websites. Why updates are critical, and why behaviour still matters. Practical iPhone protection steps.">
+  <meta name="description-zh" content="针对旧版 iOS 的网站免交互攻击。为什么更新至关重要，行为仍然重要。实用的 iPhone 防护步骤。">
+  <meta property="og:title" content="Уязвимости Apple iOS 2026: drive-by и защита">
+  <meta property="og:description" content="Разбор актуальных рисков iOS и рекомендаций по защите.">
+  <meta property="og:image" content="https://files-srv1-cloud.dalam.world/wp-cont/cloud1/Dalam.World_986a24368fb19c3f_Dalam.World_66318d5f24.jpg">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="apple-ios.html">
+  <link rel="alternate" hreflang="ru" href="apple-ios.html?lang=ru">
+  <link rel="alternate" hreflang="en" href="apple-ios.html?lang=en">
+  <link rel="alternate" hreflang="zh" href="apple-ios.html?lang=zh">
+    <script src="https://res.dalam.world/dwmw.js?th" async></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Уязвимости Apple iOS 2026: drive-by атаки и защита",
+    "description": "Практический разбор рисков старых версий iOS и мер защиты",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-02",
+    "author": { "@type": "Organization", "name": "Security Awareness Hub" },
+    "inLanguage": ["ru", "en", "zh"]
+  }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-overlay"></div>
+  <div class="bg-grid"></div>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span>Security Hub</span>
+      </a>
+      <nav>
+        <a href="index.html">
+          <span class="inline-lang active" data-lang="ru">Главная</span>
+          <span class="inline-lang" data-lang="en">Home</span>
+          <span class="inline-lang" data-lang="zh">首页</span>
+        </a>
+        <a href="telegram-ads.html">Telegram Ads</a>
+        <a href="apple-ios.html" class="active">iOS</a>
+        <a href="protection.html">
+          <span class="inline-lang active" data-lang="ru">Защита</span>
+          <span class="inline-lang" data-lang="en">Protection</span>
+          <span class="inline-lang" data-lang="zh">防护</span>
+        </a>
+      </nav>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <article>
+    <header class="article-header">
+      <div class="breadcrumb">
+        <a href="index.html">
+          <span class="inline-lang active" data-lang="ru">Главная</span>
+          <span class="inline-lang" data-lang="en">Home</span>
+          <span class="inline-lang" data-lang="zh">首页</span>
+        </a> / iOS
+      </div>
+      <h1 data-lang="ru">Уязвимости iOS и drive-by атаки: не обязательно обновлять телефон «прямо сейчас» — но нужно изменить поведение</h1>
+      <h1 data-lang="en">iOS Vulnerabilities & Drive-by Attacks: You Don’t Always Have to Update Immediately — But You Must Change Behaviour</h1>
+      <h1 data-lang="zh">iOS 漏洞与免交互攻击：不必立即更新手机——但必须改变行为</h1>
+      <div class="article-meta">
+        <span>📅 2026-12-02</span>
+        <span>⏱ 10–12 мин</span>
+        <span>🏷 Security / Apple</span>
+      </div>
+    </header>
+
+    <div class="article-body">
+      <!-- RU -->
+      <div data-lang="ru">
+        <div class="alert-box warning">
+          <h4>Контекст 2026</h4>
+          <p>В конце 2026 года WhatsApp, Telegram и другие сервисы начали предупреждать и ограничивать пользователей на уязвимых версиях iOS: вредоносное ПО может заразить iPhone просто при посещении вредоносного сайта — без скачивания приложений и без явного клика.</p>
+        </div>
+
+        <p>Классический миф «iPhone не заражается» давно не соответствует реальности. Современные цепочки эксплойтов (в публичных отчётах упоминаются семейства вроде Coruna и DarkSword) позволяют злоумышленникам получать доступ к устройству через браузер. Пользователь открывает страницу — и цепочка срабатывает.</p>
+
+        <h2>Что такое drive-by атака в контексте iOS</h2>
+        <p>Drive-by (или watering-hole) — атака, при которой достаточно посетить скомпрометированный или специально созданный сайт. На уязвимой версии iOS браузер (WebKit) может быть использован для выхода из песочницы и дальнейшего доступа к данным приложений, сессиям мессенджеров, кошелькам и т.д.</p>
+        <p>Ключевые моменты:</p>
+        <ul>
+          <li>не требуется установка «подозрительного» приложения;</li>
+          <li>не всегда нужен даже явный клик по кнопке;</li>
+          <li>цель — часто кража сессий мессенджеров, криптокошельков, учётных данных;</li>
+          <li>затронуты в первую очередь <strong>не обновлённые</strong> версии iOS.</li>
+        </ul>
+
+        <h2>«Не обязательно обновлять телефон» — насколько это правда</h2>
+        <p>Полностью отказываться от обновлений опасно. Однако реальность такова:</p>
+        <ul>
+          <li>не все модели получают последние версии iOS;</li>
+          <li>некоторые пользователи откладывают обновления из-за места, батареи или совместимости;</li>
+          <li>даже на поддерживаемых устройствах обновление может быть отложено на дни/недели.</li>
+        </ul>
+        <p>Поэтому практический подход такой:</p>
+        <ol>
+          <li><strong>Если устройство поддерживает актуальную iOS</strong> — обновитесь как можно скорее. Это закрывает известные цепочки.</li>
+          <li><strong>Если обновить нельзя или пока не получается</strong> — радикально снизьте риск поведения: не заходите на сомнительные сайты, не открывайте рекламные ссылки и неизвестные каналы <em>с основного устройства</em>.</li>
+        </ol>
+
+        <div class="alert-box">
+          <h4>Важный принцип</h4>
+          <p>Основное устройство (где хранятся банк, мессенджеры, почта, 2FA) не должно использоваться для «серфинга в серой зоне». Для рискованного просмотра лучше отдельный браузер/профиль или другое устройство.</p>
+        </div>
+
+        <h2>Связь с Telegram и WhatsApp</h2>
+        <p>Когда iOS скомпрометирован, злоумышленник часто получает доступ к данным приложений. Отсюда:</p>
+        <ul>
+          <li>массовые жалобы на взломы аккаунтов Telegram у владельцев iPhone;</li>
+          <li>требования WhatsApp обновлять iOS перед повторным входом;</li>
+          <li>рекомендации сервисов включить обновления и проверять сессии.</li>
+        </ul>
+        <p>То есть проблема часто начинается не «внутри» Telegram, а на уровне ОС и браузера, а заканчивается захватом аккаунта мессенджера.</p>
+
+        <h2>Практические меры (если обновление отложено)</h2>
+        <div class="protect-list">
+          <div class="protect-item">
+            <div class="num">1</div>
+            <div>
+              <strong>Минимизируйте веб-серфинг с основного iPhone</strong><br>
+              Не открывайте неизвестные ссылки из рекламы, чатов и писем. Лучше отложить или открыть на другом устройстве.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">2</div>
+            <div>
+              <strong>Не заходите в сомнительные каналы и сайты</strong><br>
+              Особенно те, что обещают «халяву», «проверку активности», «подарки» или содержат агрессивную рекламу внизу.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">3</div>
+            <div>
+              <strong>Включите режим блокировки (Lockdown Mode), если доступен</strong><br>
+              На поддерживаемых версиях iOS он сильно усложняет многие веб-эксплойты.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">4</div>
+            <div>
+              <strong>Держите 2FA и проверяйте сессии</strong><br>
+              В Telegram и WhatsApp регулярно смотрите список устройств и завершайте чужие.
+            </div>
+          </div>
+          <div class="protect-item">
+            <div class="num">5</div>
+            <div>
+              <strong>Планируйте обновление</strong><br>
+              Даже если сейчас «некогда» — поставьте напоминание. Окно уязвимости растёт с каждым днём.
+            </div>
+          </div>
+        </div>
+
+        <h2>Вывод</h2>
+        <p>Обновление iOS — самый надёжный способ закрыть известные drive-by цепочки. Но пока оно не сделано, поведение решает очень многое: не посещать сомнительные ресурсы с основного устройства — уже существенно снижает риск. Паника не нужна; системность — нужна.</p>
+        <p>Полный чек-лист — на странице <a href="protection.html">«Максимальная защита»</a>.</p>
+      </div>
+
+      <!-- EN -->
+      <div data-lang="en">
+        <div class="alert-box warning">
+          <h4>2026 context</h4>
+          <p>In late 2026 WhatsApp, Telegram and other services started warning and restricting users on vulnerable iOS versions: malware can infect an iPhone simply by visiting a malicious website — without downloading apps and without an explicit click.</p>
+        </div>
+
+        <p>The classic myth “iPhones don’t get infected” no longer holds. Modern exploit chains (public reports mention families such as Coruna and DarkSword) allow attackers to gain device access through the browser. The user opens a page — and the chain fires.</p>
+
+        <h2>What a drive-by attack means on iOS</h2>
+        <p>Drive-by (or watering-hole) attacks require only visiting a compromised or attacker-controlled site. On a vulnerable iOS version the browser (WebKit) can be leveraged to escape the sandbox and reach app data, messenger sessions, wallets, etc.</p>
+        <ul>
+          <li>no need to install a “suspicious” app;</li>
+          <li>sometimes no explicit button click is required;</li>
+          <li>targets often include messenger sessions, crypto wallets, credentials;</li>
+          <li>primarily affects <strong>unupdated</strong> iOS versions.</li>
+        </ul>
+
+        <h2>“You don’t have to update the phone” — how true is that?</h2>
+        <p>Completely refusing updates is dangerous. Reality, however:</p>
+        <ul>
+          <li>not every model receives the latest iOS;</li>
+          <li>some users delay updates due to storage, battery or compatibility;</li>
+          <li>even on supported devices updates can be postponed for days or weeks.</li>
+        </ul>
+        <p>Practical approach:</p>
+        <ol>
+          <li><strong>If the device supports current iOS</strong> — update as soon as possible. This closes known chains.</li>
+          <li><strong>If you cannot update yet</strong> — radically reduce behavioural risk: do not visit dubious sites, do not open ad links or unknown channels <em>from your main device</em>.</li>
+        </ol>
+
+        <div class="alert-box">
+          <h4>Key principle</h4>
+          <p>The primary device (bank, messengers, mail, 2FA) should not be used for “grey-zone” browsing. For risky viewing use a separate browser/profile or another device.</p>
+        </div>
+
+        <h2>Link to Telegram and WhatsApp</h2>
+        <p>Once iOS is compromised, attackers often obtain app data. Hence mass reports of Telegram account takeovers on iPhones, WhatsApp requiring iOS updates before re-login, and service recommendations to enable updates and check sessions. The problem often starts at OS/browser level and ends with messenger account takeover.</p>
+
+        <h2>Practical steps (if update is delayed)</h2>
+        <div class="protect-list">
+          <div class="protect-item"><div class="num">1</div><div><strong>Minimise web surfing on the main iPhone</strong><br>Do not open unknown links from ads, chats or emails. Prefer another device.</div></div>
+          <div class="protect-item"><div class="num">2</div><div><strong>Avoid dubious channels and sites</strong><br>Especially those promising freebies, “activity checks”, gifts or heavy bottom ads.</div></div>
+          <div class="protect-item"><div class="num">3</div><div><strong>Enable Lockdown Mode if available</strong><br>On supported iOS versions it significantly complicates many web exploits.</div></div>
+          <div class="protect-item"><div class="num">4</div><div><strong>Keep 2FA and review sessions</strong><br>In Telegram and WhatsApp regularly check device lists and terminate unknown ones.</div></div>
+          <div class="protect-item"><div class="num">5</div><div><strong>Plan the update</strong><br>Even if “not now” — set a reminder. The vulnerability window grows every day.</div></div>
+        </div>
+
+        <h2>Conclusion</h2>
+        <p>Updating iOS is the most reliable way to close known drive-by chains. Until that is done, behaviour matters a lot: not visiting questionable resources from the main device already reduces risk substantially. Panic is unnecessary; consistency is required.</p>
+        <p>Full checklist on the <a href="protection.html">Maximum Protection</a> page.</p>
+      </div>
+
+      <!-- ZH -->
+      <div data-lang="zh">
+        <div class="alert-box warning">
+          <h4>2026 背景</h4>
+          <p>2026 年末，WhatsApp、Telegram 等服务开始警告并限制使用存在漏洞的 iOS 版本的用户：恶意软件只需访问恶意网站即可感染 iPhone——无需下载应用，也无需明确点击。</p>
+        </div>
+
+        <p>“iPhone 不会被感染”的经典迷思早已不符现实。现代漏洞利用链（公开报告提及 Coruna、DarkSword 等家族）允许攻击者通过浏览器获得设备访问权。用户打开页面——链条即触发。</p>
+
+        <h2>iOS 上的免交互（drive-by）攻击是什么</h2>
+        <p>Drive-by（或 watering-hole）攻击只需访问被入侵或攻击者控制的网站。在存在漏洞的 iOS 版本上，浏览器（WebKit）可被利用以逃逸沙箱并触及应用数据、即时通讯会话、钱包等。</p>
+        <ul>
+          <li>无需安装“可疑”应用；</li>
+          <li>有时甚至不需要明确按钮点击；</li>
+          <li>目标常包括即时通讯会话、加密货币钱包、凭据；</li>
+          <li>主要影响<strong>未更新</strong>的 iOS 版本。</li>
+        </ul>
+
+        <h2>“不必更新手机”——有多真实？</h2>
+        <p>完全拒绝更新是危险的。但现实是：</p>
+        <ul>
+          <li>并非所有机型都能获得最新 iOS；</li>
+          <li>部分用户因存储、电池或兼容性而推迟更新；</li>
+          <li>即便在支持的设备上，更新也可能被推迟数天或数周。</li>
+        </ul>
+        <p>实用做法：</p>
+        <ol>
+          <li><strong>若设备支持当前 iOS</strong>——尽快更新。这可关闭已知链条。</li>
+          <li><strong>若暂时无法更新</strong>——大幅降低行为风险：不要从主设备访问可疑网站、广告链接或未知频道。</li>
+        </ol>
+
+        <div class="alert-box">
+          <h4>关键原则</h4>
+          <p>主设备（银行、即时通讯、邮件、2FA）不应被用于“灰色地带”浏览。有风险的查看请使用单独浏览器/配置文件或其他设备。</p>
+        </div>
+
+        <h2>与 Telegram 和 WhatsApp 的关联</h2>
+        <p>一旦 iOS 被入侵，攻击者常能获取应用数据。因此出现 iPhone 用户 Telegram 账户被大规模接管的报告、WhatsApp 要求更新 iOS 后才能重新登录，以及服务建议启用更新并检查会话。问题往往始于操作系统/浏览器层面，终于即时通讯账户被接管。</p>
+
+        <h2>实用步骤（若更新被推迟）</h2>
+        <div class="protect-list">
+          <div class="protect-item"><div class="num">1</div><div><strong>尽量减少在主 iPhone 上的网页浏览</strong><br>不要打开来自广告、聊天或邮件的未知链接。优先使用其他设备。</div></div>
+          <div class="protect-item"><div class="num">2</div><div><strong>避免可疑频道和网站</strong><br>尤其是承诺免费、活跃度检查、礼物或底部有大量广告的。</div></div>
+          <div class="protect-item"><div class="num">3</div><div><strong>若可用则启用锁定模式（Lockdown Mode）</strong><br>在支持的 iOS 版本上，它会显著增加许多网页漏洞利用的难度。</div></div>
+          <div class="protect-item"><div class="num">4</div><div><strong>保持 2FA 并检查会话</strong><br>在 Telegram 和 WhatsApp 中定期查看设备列表并终止未知会话。</div></div>
+          <div class="protect-item"><div class="num">5</div><div><strong>规划更新</strong><br>即便“现在不行”——设置提醒。漏洞窗口每天都在扩大。</div></div>
+        </div>
+
+        <h2>结论</h2>
+        <p>更新 iOS 是关闭已知 drive-by 链条最可靠的方式。在完成更新之前，行为至关重要：不从主设备访问可疑资源已能大幅降低风险。无需恐慌，需要的是系统性。</p>
+        <p>完整清单见 <a href="protection.html">最大防护</a> 页面。</p>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    <p>
+      <span class="inline-lang active" data-lang="ru">© 2026 Security Awareness Hub · <a href="index.html">На главную</a></span>
+      <span class="inline-lang" data-lang="en">© 2026 Security Awareness Hub · <a href="index.html">Home</a></span>
+      <span class="inline-lang" data-lang="zh">© 2026 Security Awareness Hub · <a href="index.html">首页</a></span>
+    </p>
+  </footer>
+  <script src="js/i18n.js"></script>
+</body>
+</html>

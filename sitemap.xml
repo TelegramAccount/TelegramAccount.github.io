@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>./index.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="./index.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="./index.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="./index.html?lang=zh"/>
+  </url>
+  <url>
+    <loc>./telegram-ads.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="./telegram-ads.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="./telegram-ads.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="./telegram-ads.html?lang=zh"/>
+  </url>
+  <url>
+    <loc>./apple-ios.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="./apple-ios.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="./apple-ios.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="./apple-ios.html?lang=zh"/>
+  </url>
+  <url>
+    <loc>./protection.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="./protection.html?lang=ru"/>
+    <xhtml:link rel="alternate" hreflang="en" href="./protection.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="./protection.html?lang=zh"/>
+  </url>
+</urlset>
